@@ -45,7 +45,7 @@ export default function Home() {
       <section className="mt-16 grid gap-8 md:grid-cols-[1.35fr_1fr]">
         <article className="rounded-2xl border border-(--line-subtle) bg-(--color-warm-paper) p-8">
           <h2 className="font-display text-4xl text-(--color-forest)">
-            Why this exists
+            Our Vision
           </h2>
           <p className="prose-wisdom mt-4 text-(--color-charcoal)/88">
             College can feel like pressure to know everything now. The Legacy

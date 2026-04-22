@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Panelist placeholder portrait</title>
+  <desc id="desc">Neutral placeholder icon for panelist photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9D0C2" />
+      <stop offset="100%" stop-color="#CDD9CC" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="160" height="160" rx="80" fill="url(#bg)" />
+  <circle cx="80" cy="62" r="26" fill="#F2ECDF" />
+  <path d="M28 142c6-28 24-44 52-44s46 16 52 44" fill="#F2ECDF" />
+</svg>

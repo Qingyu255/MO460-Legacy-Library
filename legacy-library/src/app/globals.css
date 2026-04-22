@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --color-ivory: #f7f4ec;
+  --color-warm-paper: #f2ecdf;
+  --color-forest: #1f3a34;
+  --color-charcoal: #252824;
+  --color-sage: #cdd9cc;
+  --color-stone: #d9d0c2;
+  --color-faded-blue: #ced9e2;
+  --color-brass: #9c8447;
+  --line-subtle: rgba(31, 58, 52, 0.17);
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--font-cormorant), "Times New Roman", serif;
+}
+
+.prose-wisdom p {
+  line-height: 1.75;
+}
+
+.paper-panel {
+  border: 1px solid var(--line-subtle);
+  background: linear-gradient(
+    165deg,
+    rgba(247, 244, 236, 0.95) 0%,
+    rgba(242, 236, 223, 0.95) 100%
+  );
+  box-shadow: 0 12px 30px rgba(23, 31, 28, 0.05);
+}
+
+.texture-soft {
+  background-image: radial-gradient(
+      rgba(156, 132, 71, 0.06) 1px,
+      transparent 1px
+    ),
+    radial-gradient(rgba(31, 58, 52, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px, 28px 28px;
+  background-position: 0 0, 12px 12px;
+}
